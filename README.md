@@ -1,21 +1,22 @@
 
-<!-- ===================================================== -->
-<!--                 YOHAN KAVINDU PROFILE                 -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!--                 YOHAN KAVINDU PROFILE                  -->
+<!--       IT INFRASTRUCTURE | NETWORKING | CLOUD            -->
+<!-- ====================================================== -->
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050A30,40:005F99,100:00C9FF&text=YOHAN%20KAVINDU&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=IT%20INFRASTRUCTURE%20%7C%20NETWORKING%20%7C%20CLOUD&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=IT+Support+Enthusiast;Networking+%26+Infrastructure+Learner;Exploring+AWS+%26+Microsoft+Azure;Building+Practical+IT+Projects;Learning+Today%2C+Engineering+Tomorrow!" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=750&lines=IT+Support+%26+Infrastructure+Enthusiast;Networking+%26+System+Administration;Exploring+AWS+%26+Microsoft+Azure;Building+Practical+IT+Knowledge;From+Networking+to+Cloud+Engineering!" alt="Typing Animation"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YohanKavindu&label=PROFILE%20VISITORS&color=00C9FF&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=YohanKavindu&label=PROFILE%20VIEWS&color=00C9FF&style=for-the-badge" alt="Profile Views"/>
 
 <img src="https://img.shields.io/github/followers/YohanKavindu?style=for-the-badge&logo=github&label=FOLLOWERS&color=536DFE" alt="Followers"/>
 
-<img src="https://img.shields.io/github/stars/YohanKavindu?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=845EC2" alt="Stars"/>
+<img src="https://img.shields.io/github/stars/YohanKavindu?style=for-the-badge&logo=github&label=STARS&color=845EC2" alt="Stars"/>
 
 </div>
 
@@ -23,21 +24,22 @@
 
 ## 👨‍💻 ABOUT ME
 
-<img align="right" width="230" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Coding"/>
+<img align="right" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation"/>
 
 Hello! I'm **Yohan Kavindu**, an IT enthusiast from **Sri Lanka 🇱🇰**.
 
-I'm passionate about IT infrastructure, computer networking, system administration, and cloud computing.
+I'm interested in IT infrastructure, computer networking, system administration, cybersecurity, and cloud computing.
 
-My goal is to build a strong foundation in networking and infrastructure, then grow into cloud engineering and cloud architecture.
+My career goal is to build strong practical experience in networking and infrastructure, progress into cloud engineering, and eventually explore cloud consulting.
 
 - 🎓 HNDIT in Information Technology – Final Year (Results Pending)
 - 📜 NVQ Level 5 in Information Technology – Completed
-- 💻 Currently undertaking IT Support industrial training at Electricity Distribution Lanka (EDL)
+- 💻 Currently undertaking IT Support industrial training at EDL
 - 🌐 Interested in Network Engineering
 - ☁️ Exploring AWS and Microsoft Azure
-- 🔐 Interested in Cybersecurity
-- 🚀 Working towards becoming a Cloud Engineer
+- 🐧 Interested in Linux and system administration
+- 🔐 Exploring cybersecurity and infrastructure security
+- 🚀 Working towards a career in Cloud Engineering
 
 <br clear="right"/>
 
@@ -54,45 +56,45 @@ My goal is to build a strong foundation in networking and infrastructure, then g
 
 </div>
 
-My long-term interests include:
+**My long-term interests:**
 
 - IT Infrastructure and Technical Support
-- Enterprise Networking
+- Enterprise Networking and Network Administration
 - Cloud Infrastructure and Architecture
 - Cloud Automation and DevOps
-- Cloud Consulting
+- Cloud Consulting and Solutions
 
 ---
 
-## 🛠️ TECHNOLOGY STACK & INTERESTS
+## 🛠️ TECHNOLOGY INTERESTS
 
 ### 🌐 Networking & IT Infrastructure
 
 <p align="center">
 <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Computer%20Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white"/>
 <img src="https://img.shields.io/badge/IT%20Support-2E8B57?style=for-the-badge&logo=windows&logoColor=white"/>
 </p>
 
-### 🖥️ Operating Systems & Administration
+### 🖥️ Operating Systems
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu" alt="Operating Systems"/>
 </p>
 
-### ☁️ Cloud Computing
+### ☁️ Cloud Platforms – Learning Interests
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=aws,azure" alt="Cloud Platforms"/>
 </p>
 
-### ⚙️ DevOps & Development Tools
+### ⚙️ DevOps & Infrastructure Tools – Learning Interests
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,vscode" alt="DevOps Tools"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode" alt="DevOps and Development Tools"/>
 </p>
 
-### 💻 Web & Application Technologies
+### 💻 Web Technologies & Application Tools
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,firebase,tailwind" alt="Web Technologies"/>
@@ -100,20 +102,16 @@ My long-term interests include:
 
 ---
 
-## 📚 CURRENTLY LEARNING
-
-<div align="center">
+## 📚 CURRENTLY LEARNING & EXPLORING
 
 | Area | Learning Focus |
 |:---|:---|
 | 🌐 Networking | Routing, Switching, VLANs |
-| 🖥️ Administration | Windows & Linux Administration |
-| ☁️ AWS | Cloud Fundamentals & VPC |
-| 🔷 Azure | Azure Fundamentals & Networking |
+| 🖥️ System Administration | Windows & Linux Administration |
+| ☁️ AWS | Cloud Fundamentals & Networking |
+| 🔷 Microsoft Azure | Cloud Fundamentals & Networking |
 | 🐳 DevOps | Docker & Containerization |
-| 🔐 Security | Network & Infrastructure Security |
-
-</div>
+| 🔐 Cybersecurity | Network & Infrastructure Security |
 
 ---
 
@@ -130,7 +128,7 @@ My long-term interests include:
 <br/><br/>
 
 <a href="https://www.credly.com/users/yohan-kavindu">
-<img src="https://img.shields.io/badge/VIEW%20ALL%20CREDENTIALS-CREDLY-orange?style=for-the-badge&logo=credly&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20MY%20CREDENTIALS-CREDLY-orange?style=for-the-badge&logo=credly&logoColor=white"/>
 </a>
 
 </div>
@@ -139,39 +137,62 @@ My long-term interests include:
 
 ## 🔧 PRACTICAL EXPERIENCE
 
-### IT Support Industrial Training
-**Electricity Distribution Lanka (Pvt) Ltd. – EDL**
+### IT Support – Industrial Training
 
-📍 Southern Province Office
+**Electricity Distribution Lanka (Private) Limited – EDL**
 
-My practical training exposure includes:
+📍 Southern Province Office, Sri Lanka
 
-- Basic computer hardware and software support
-- Windows operating system troubleshooting
-- Software installation and configuration
-- Printer troubleshooting and maintenance
-- Desktop and laptop maintenance
-- Microsoft Office and application support
-- Assisting users with common IT issues
+📅 19 October 2026 – 19 April 2027
 
-*Industrial training period: October 2026 – April 2027.*
+Industrial training arranged through NAITA.
+
+**Practical Exposure:**
+
+- Providing basic computer hardware and software support.
+- Installing and configuring software applications.
+- Troubleshooting Windows operating system issues.
+- Troubleshooting printers and common printing problems.
+- Performing basic desktop and laptop maintenance.
+- Cleaning and maintaining computer equipment.
+- Supporting Microsoft Office and other office applications.
+- Assisting users with common IT-related problems.
+- Working with browser-based office applications.
+
+**Environment & Technologies:**
+
+- Windows 7 / Windows 8
+- Desktop Computers and Laptops
+- Printers and Office Equipment
+- Microsoft Office
+- Web Browsers and Office Applications
+
+*This section describes my industrial training exposure and practical support activities.*
 
 ---
 
 ## 🚀 PROJECTS & HOMELABS
 
-I'm building practical projects to strengthen my knowledge of IT infrastructure, networking, and cloud technologies.
+I'm planning and developing practical projects to strengthen my knowledge of IT infrastructure, networking, and cloud technologies.
 
-| Project | Focus | Status |
+| Project | Technology / Focus | Status |
 |:---|:---|:---|
 | Enterprise Network Design | Cisco Networking | Planned |
 | Windows Server Home Lab | System Administration | Planned |
 | AWS Cloud Networking Lab | AWS / VPC | Planned |
 | Linux Administration Lab | Linux | Planned |
-| IT Support Knowledge Base | Troubleshooting | In Progress |
-| Docker & Cloud Lab | DevOps | Planned |
+| IT Support Knowledge Base | IT Troubleshooting | Planned |
+| Docker & Cloud Lab | Docker / Cloud | Planned |
 
-*Project status will be updated as practical work is completed.*
+**My project goals:**
+
+- Build practical networking labs.
+- Document troubleshooting procedures.
+- Explore cloud infrastructure through hands-on labs.
+- Publish project configurations and learning documentation.
+- Develop a professional technical portfolio.
+
+*Project status will be updated as I complete each project.*
 
 ---
 
@@ -205,7 +226,7 @@ I'm building practical projects to strengthen my knowledge of IT infrastructure,
 
 <div align="center">
 
-**Watch Pac-Man explore my GitHub contribution history!**
+**My contribution history – Pac-Man Edition**
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
@@ -221,15 +242,15 @@ I'm building practical projects to strengthen my knowledge of IT infrastructure,
 
 ---
 
-## 💬 DEVELOPER MINDSET
+## 💡 MY DEVELOPER MINDSET
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Developer Quote" width="90%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1500&color=00C9FF&center=true&vCenter=true&width=650&lines=Keep+Learning.;Build+Practical+Skills.;Solve+Real+World+Problems.;Never+Stop+Improving." alt="Developer Mindset"/>
 
 <br/><br/>
 
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="240" alt="Technology Animation"/>
+<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="240" alt="Developer Animation"/>
 
 </div>
 
